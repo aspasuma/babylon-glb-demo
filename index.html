@@ -8,6 +8,8 @@
   html, body { margin: 0; height: 100%; overflow: hidden; font-family: sans-serif; }
   #view { width: 100%; height: 100%; display: block; touch-action: none; }
   #bar { position: fixed; top: 12px; left: 12px; right: 12px; background: #fff; padding: 10px; border-radius: 8px; width: fit-content; }
+  #animations button { margin: 8px 6px 0 0; padding: 6px 14px; cursor: pointer; }
+  #animations button[aria-pressed="true"] { background: #222; color: #fff; }
 </style>
 </head>
 <body>
@@ -15,6 +17,7 @@
 <div id="bar">
   <input type="file" id="file" accept=".glb">
   <div id="status">Choose a .glb file</div>
+  <div id="animations"></div>
 </div>
 
 <script src="https://cdn.babylonjs.com/babylon.js"></script>
